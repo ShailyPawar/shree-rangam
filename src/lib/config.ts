@@ -1,0 +1,35 @@
+export const SITE_CONFIG = {
+  companyName: "Shree Rangam Group",
+  cityState: "Your City, State",
+  country: "India",
+  tagline: "Crafted Homes for Generations",
+  heroSubtext:
+    "Thoughtfully planned residences, gated villas, and landmark commercial spaces built on RERA transparency, structural integrity, and timeless family living.",
+  email: "info@shreerangamgroup.com",
+  phone: "+91 98XXX XXXXX",
+  phoneHref: "tel:+919800000000",
+  whatsapp: "+91 98XXX XXXXX",
+  whatsappHref: "https://wa.me/919800000000",
+  siteOfficeAddress: "Site Office Address, Your City, State, PIN",
+  corporateOfficeAddress: "Corporate Office Address, Your City, State, PIN",
+  workingHours: "Mon – Sun: 10:00 AM – 7:00 PM",
+  reraNumber: "RERA-REG-XXXXXXXX",
+  reraWebsiteUrl: "https://rera.example.gov.in",
+  reraWebsiteLabel: "State RERA Official Portal",
+  disclaimer: "Images are for illustration only. Details are subject to change.",
+  keyNumbers: {
+    years: "15+",
+    projects: "12+",
+    homesDelivered: "1,200+",
+  },
+  social: {
+    facebook: "#facebook",
+    instagram: "#instagram",
+    linkedin: "#linkedin",
+    youtube: "#youtube",
+  },
+  analytics: {
+    gaId: process.env.NEXT_PUBLIC_GA_ID || "",
+    metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID || "",
+  },
+} as const;
